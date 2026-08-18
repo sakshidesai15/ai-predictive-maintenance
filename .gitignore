@@ -1,0 +1,22 @@
+# Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Databases & logs
+*.db
+*.sqlite3
+*.log
+
+# System & IDE files
+.DS_Store
+.vscode/
+.idea/
+.gemini/
